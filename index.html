@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leather Electrical Rental Apartments | Modern Living in Lae, PNG</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#0f172a',
+              800: '#1e293b',
+              700: '#334155',
+            },
+            amber: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Subtle reveal animation on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Custom scrollbar for polish */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #0f172a; }
+    ::-webkit-scrollbar-thumb { background: #d97706; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #f59e0b; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased overflow-x-hidden">
+
+  <!-- ======================== 1. NAVIGATION BAR ======================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-navy-900/95 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+            <svg class="w-6 h-6 text-navy-900" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block text-white font-bold text-sm sm:text-base tracking-tight">Leather Electrical</span>
+            <span class="block text-amber-400 text-[11px] font-medium uppercase tracking-widest">Rental Apartments</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-200">
+          <a href="#home" class="hover:text-amber-400 transition-colors">Home</a>
+          <a href="#units" class="hover:text-amber-400 transition-colors">Units</a>
+          <a href="#gallery" class="hover:text-amber-400 transition-colors">Gallery</a>
+          <a href="#amenities" class="hover:text-amber-400 transition-colors">Amenities</a>
+          <a href="#location" class="hover:text-amber-400 transition-colors">Location</a>
+          <a href="#contact" class="hover:text-amber-400 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA + Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-semibold text-sm shadow-lg shadow-amber-500/25 transition-all hover:-translate-y-0.5">
+            Book a Viewing
+          </a>
+          <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-slate-800 text-slate-200 hover:text-amber-400 focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-navy-900 border-t border-slate-800 px-4 pt-3 pb-5 space-y-2">
+      <a href="#home" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-800 hover:text-amber-400">Home</a>
+      <a href="#units" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-800 hover:text-amber-400">Units</a>
+      <a href="#gallery" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-800 hover:text-amber-400">Gallery</a>
+      <a href="#amenities" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-800 hover:text-amber-400">Amenities</a>
+      <a href="#location" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-800 hover:text-amber-400">Location</a>
+      <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-slate-800 hover:text-amber-400">Contact</a>
+      <a href="#contact" class="mobile-link block text-center mt-2 px-4 py-3 rounded-xl bg-amber-500 text-navy-900 font-semibold">Book a Viewing</a>
+    </div>
+  </header>
+
+  <!-- ======================== 2. HERO SECTION ======================== -->
+  <section id="home" class="relative min-h-[92vh] flex items-center pt-20 overflow-hidden bg-navy-900">
+    <!-- Background Image with Dark Gradient Overlay -->
+    <div class="absolute inset-0 z-0">
+      <img
+        src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1920&q=80"
+        onerror="this.src='https://placehold.co/1920x1080/0f172a/f59e0b?text=Leather+Electrical+Apartments'"
+        alt="Modern Apartment Exterior in Lae"
+        class="w-full h-full object-cover object-center opacity-40"
+      />
+      <div class="absolute inset-0 bg-gradient-to-br from-navy-900/95 via-navy-900/80 to-navy-800/70"></div>
+      <!-- Decorative Amber Glow -->
+      <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 w-full">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs sm:text-sm font-semibold mb-6">
+          <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+          Now Leasing in Lae, Morobe Province, PNG
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1] mb-6">
+          Modern Living in Lae — <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-amber-500">Leather Electrical</span> Rental Apartments
+        </h1>
+
+        <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-8 max-w-2xl">
+          Discover <strong>7 secure, well-maintained rental units</strong> designed for comfort and peace of mind. Choose from <strong>1 × 4-Bedroom</strong> family/executive residence or <strong>6 × 2-Bedroom</strong> modern apartments at <span class="text-amber-400 font-semibold">K3,000 / month</span>.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 mb-12">
+          <a href="#units" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-bold text-base shadow-xl shadow-amber-500/25 transition-all hover:-translate-y-0.5">
+            View Units
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-base border border-white/20 backdrop-blur-sm transition-all">
+            Inquire Now
+          </a>
+        </div>
+
+        <!-- Quick Property Stats Bar -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl">
+          <div class="bg-slate-800/70 backdrop-blur-md border border-slate-700/70 rounded-2xl p-4">
+            <p class="text-2xl sm:text-3xl font-extrabold text-amber-400">K3,000</p>
+            <p class="text-xs text-slate-300 mt-1">Per Month</p>
+          </div>
+          <div class="bg-slate-800/70 backdrop-blur-md border border-slate-700/70 rounded-2xl p-4">
+            <p class="text-2xl sm:text-3xl font-extrabold text-white">7 Units</p>
+            <p class="text-xs text-slate-300 mt-1">Total Available</p>
+          </div>
+          <div class="bg-slate-800/70 backdrop-blur-md border border-slate-700/70 rounded-2xl p-4">
+            <p class="text-2xl sm:text-3xl font-extrabold text-white">1 × 4BR</p>
+            <p class="text-xs text-slate-300 mt-1">Executive Unit</p>
+          </div>
+          <div class="bg-slate-800/70 backdrop-blur-md border border-slate-700/70 rounded-2xl p-4">
+            <p class="text-2xl sm:text-3xl font-extrabold text-white">6 × 2BR</p>
+            <p class="text-xs text-slate-300 mt-1">Modern Units</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 3. UNITS & PRICING SECTION ======================== -->
+  <section id="units" class="py-20 sm:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <span class="text-amber-600 font-semibold text-sm uppercase tracking-widest">Units & Pricing</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Choose Your Ideal Residence</h2>
+        <p class="text-slate-600 mt-3 text-base sm:text-lg">Simple, transparent monthly rent of <strong class="text-navy-900">K3,000 / month</strong> in a secure Lae compound backed by Leather Electrical maintenance.</p>
+
+        <!-- Filter Buttons -->
+        <div class="inline-flex p-1.5 rounded-xl bg-slate-200/80 mt-6">
+          <button data-filter="all" class="unit-filter-btn px-5 py-2 rounded-lg text-sm font-semibold bg-navy-900 text-white shadow transition-all">All Units (7)</button>
+          <button data-filter="4br" class="unit-filter-btn px-5 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-navy-900 transition-all">4-Bedroom (1)</button>
+          <button data-filter="2br" class="unit-filter-btn px-5 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:text-navy-900 transition-all">2-Bedroom (6)</button>
+        </div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div id="unitsGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+        <!-- 1 x 4-Bedroom Unit Card -->
+        <div data-unit-type="4br" class="unit-card reveal bg-white rounded-3xl shadow-lg shadow-slate-200/70 border border-slate-200 overflow-hidden flex flex-col hover:shadow-xl transition-shadow">
+          <div class="relative h-64 sm:h-72 overflow-hidden bg-navy-800">
+            <img
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.src='https://placehold.co/800x500/1e293b/fbbf24?text=4-Bedroom+Unit'"
+              alt="4-Bedroom Family Executive Unit"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute top-4 left-4 flex gap-2">
+              <span class="px-3.5 py-1.5 rounded-full bg-amber-500 text-navy-900 text-xs font-bold shadow">Only 1 Unit Available</span>
+              <span class="px-3.5 py-1.5 rounded-full bg-navy-900/90 text-white text-xs font-semibold">Executive / Family</span>
+            </div>
+          </div>
+
+          <div class="p-6 sm:p-8 flex flex-col flex-1">
+            <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+              <div>
+                <h3 class="text-2xl font-bold text-navy-900">4-Bedroom Unit</h3>
+                <p class="text-slate-500 text-sm mt-1">Spacious layout ideal for families or corporate executives</p>
+              </div>
+              <div class="text-left sm:text-right">
+                <p class="text-3xl font-extrabold text-amber-600">K3,000</p>
+                <p class="text-xs text-slate-500 font-medium">per month</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 my-5">
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">🛏</span> 4 Spacious Bedrooms
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">🛁</span> Modern Bathrooms
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">🛋</span> Open Living & Dining
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">🍳</span> Full Fitted Kitchen
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">🚗</span> Secure Private Parking
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">⚡</span> Backup Power & Water
+              </div>
+            </div>
+
+            <div class="mt-auto pt-4 border-t border-slate-100 flex flex-col sm:flex-row gap-3">
+              <button onclick="reserveUnit('4-Bedroom Unit')" class="flex-1 px-6 py-3.5 rounded-xl bg-navy-900 hover:bg-amber-500 hover:text-navy-900 text-white font-semibold text-sm transition-colors shadow">
+                Reserve / Inquire
+              </button>
+              <a href="#gallery" class="px-6 py-3.5 rounded-xl border border-slate-300 hover:border-navy-900 text-navy-900 font-semibold text-sm text-center transition-colors">
+                View Photos
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 x 2-Bedroom Units Card -->
+        <div data-unit-type="2br" class="unit-card reveal bg-white rounded-3xl shadow-lg shadow-slate-200/70 border border-slate-200 overflow-hidden flex flex-col hover:shadow-xl transition-shadow">
+          <div class="relative h-64 sm:h-72 overflow-hidden bg-navy-800">
+            <img
+              src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80"
+              onerror="this.src='https://placehold.co/800x500/1e293b/fbbf24?text=2-Bedroom+Unit'"
+              alt="2-Bedroom Modern Apartment Unit"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+            />
+            <div class="absolute top-4 left-4 flex gap-2">
+              <span class="px-3.5 py-1.5 rounded-full bg-emerald-500 text-white text-xs font-bold shadow">6 Units Available</span>
+              <span class="px-3.5 py-1.5 rounded-full bg-navy-900/90 text-white text-xs font-semibold">Modern Comfort</span>
+            </div>
+          </div>
+
+          <div class="p-6 sm:p-8 flex flex-col flex-1">
+            <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+              <div>
+                <h3 class="text-2xl font-bold text-navy-900">2-Bedroom Units</h3>
+                <p class="text-slate-500 text-sm mt-1">Modern, practical living for couples, professionals & small families</p>
+              </div>
+              <div class="text-left sm:text-right">
+                <p class="text-3xl font-extrabold text-amber-600">K3,000</p>
+                <p class="text-xs text-slate-500 font-medium">per month</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 my-5">
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">🛏</span> 2 Comfortable Bedrooms
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">🛁</span> Tiled Bathroom
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">🛋</span> Bright Living & Dining
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">🍳</span> Modern Kitchenette
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">🚗</span> Gated Car Park
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700 bg-slate-50 p-3 rounded-xl">
+                <span class="text-amber-500 font-bold">⚡</span> Backup Power & Water
+              </div>
+            </div>
+
+            <div class="mt-auto pt-4 border-t border-slate-100 flex flex-col sm:flex-row gap-3">
+              <button onclick="reserveUnit('2-Bedroom Unit')" class="flex-1 px-6 py-3.5 rounded-xl bg-navy-900 hover:bg-amber-500 hover:text-navy-900 text-white font-semibold text-sm transition-colors shadow">
+                Reserve / Inquire
+              </button>
+              <a href="#gallery" class="px-6 py-3.5 rounded-xl border border-slate-300 hover:border-navy-900 text-navy-900 font-semibold text-sm text-center transition-colors">
+                View Photos
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 4. INTERACTIVE 10-PHOTO GALLERY ======================== -->
+  <section id="gallery" class="py-20 sm:py-24 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+        <div>
+          <span class="text-amber-400 font-semibold text-sm uppercase tracking-widest">Property Gallery</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">10-Photo Apartment Showcase</h2>
+          <p class="text-slate-300 mt-2 max-w-xl">Browse all 10 gallery slots below. You can upload your own apartment photos right now (up to 10 at once) or replace any individual slot to preview them live.</p>
+        </div>
+
+        <!-- Upload Controls -->
+        <div class="flex flex-wrap items-center gap-3">
+          <input id="multiPhotoInput" type="file" accept="image/*" multiple class="hidden" />
+          <button id="uploadMultiBtn" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-bold text-sm shadow-lg shadow-amber-500/20 transition-all cursor-pointer">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+            Upload Your Photos (Max 10)
+          </button>
+          <button id="resetGalleryBtn" class="px-4 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-medium border border-slate-700 transition-colors">
+            Reset Demo
+          </button>
+        </div>
+      </div>
+
+      <!-- Hidden input for individual slot replace -->
+      <input id="singlePhotoInput" type="file" accept="image/*" class="hidden" />
+
+      <!-- 10-Slot Gallery Grid -->
+      <div id="galleryGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+        <!-- Populated dynamically by JavaScript -->
+      </div>
+      <p class="text-xs text-slate-400 mt-5 text-center">Tip: Click any photo to open the full-screen lightbox viewer, or hover/tap the replace button on a tile to swap a single image.</p>
+    </div>
+  </section>
+
+  <!-- ======================== 5. AMENITIES & HIGHLIGHTS ======================== -->
+  <section id="amenities" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="text-amber-600 font-semibold text-sm uppercase tracking-widest">Amenities & Highlights</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Built for Reliable Living in Lae</h2>
+        <p class="text-slate-600 mt-3">Every essential utility and security feature is thoughtfully included so you can focus on living and working comfortably.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <!-- Amenity 1 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:shadow-lg transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy-900 mb-2">24/7 Security & Gated Compound</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Fully fenced, gated compound with round-the-clock security measures to keep residents and vehicles safe.</p>
+        </div>
+
+        <!-- Amenity 2 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:shadow-lg transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy-900 mb-2">Backup Water & Power</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Reliable backup water tanks and standby power solutions ensure minimal disruption during Lae outages.</p>
+        </div>
+
+        <!-- Amenity 3 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:shadow-lg transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy-900 mb-2">Private Secure Parking</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Dedicated off-street parking inside the gated compound for residents and visiting guests.</p>
+        </div>
+
+        <!-- Amenity 4 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:shadow-lg transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy-900 mb-2">Electrical Maintenance by Leather Electrical</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Direct support from qualified Leather Electrical technicians for fast, dependable electrical upkeep.</p>
+        </div>
+
+        <!-- Amenity 5 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:shadow-lg transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy-900 mb-2">Convenient Lae Location</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Easy access to main roads, shopping centers, schools, medical facilities, and Lae business districts.</p>
+        </div>
+
+        <!-- Amenity 6 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-amber-400 hover:shadow-lg transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <h3 class="text-lg font-bold text-navy-900 mb-2">Move-In Ready Interiors</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Clean modern finishes, well-lit rooms, and practical floor plans built for long-term comfort.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 6. LOCATION SECTION ======================== -->
+  <section id="location" class="py-20 sm:py-24 bg-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <div class="reveal">
+          <span class="text-amber-600 font-semibold text-sm uppercase tracking-widest">Prime Location</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Situated in Lae, Morobe Province</h2>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            Leather Electrical Rental Apartments offer a convenient residential base in <strong>Lae, Papua New Guinea</strong> — keeping you well connected to Papua New Guinea's industrial and commercial hub while enjoying a quiet, secure home environment.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+            <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-slate-200">
+              <div class="text-amber-500 text-xl">🏢</div>
+              <div>
+                <h4 class="font-bold text-navy-900 text-sm">City Center Access</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Quick drive to Lae Top Town & commercial offices</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-slate-200">
+              <div class="text-amber-500 text-xl">🛒</div>
+              <div>
+                <h4 class="font-bold text-navy-900 text-sm">Shopping & Markets</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Close to supermarkets, pharmacies & local markets</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-slate-200">
+              <div class="text-amber-500 text-xl">🏫</div>
+              <div>
+                <h4 class="font-bold text-navy-900 text-sm">Schools & Services</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Near reputable schools & medical centers</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-slate-200">
+              <div class="text-amber-500 text-xl">🚌</div>
+              <div>
+                <h4 class="font-bold text-navy-900 text-sm">Main Transport Links</h4>
+                <p class="text-xs text-slate-500 mt-0.5">Easy access to main roads & public transport</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stylized Map Card (Ready for Google Maps iframe embed) -->
+        <div class="reveal">
+          <div class="bg-navy-900 rounded-3xl p-4 sm:p-6 shadow-2xl border border-slate-800 relative overflow-hidden">
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2 text-white font-semibold text-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                Lae, Morobe Province, PNG
+              </div>
+              <span class="text-xs text-slate-400">Map View</span>
+            </div>
+
+            <!-- Replace the div below with your Google Maps <iframe> embed code anytime -->
+            <div class="relative rounded-2xl overflow-hidden bg-slate-800 h-72 sm:h-80 flex items-center justify-center border border-slate-700">
+              <!-- Stylized Grid Background -->
+              <div class="absolute inset-0 opacity-20" style="background-image: linear-gradient(#94a3b8 1px, transparent 1px), linear-gradient(90deg, #94a3b8 1px, transparent 1px); background-size: 32px 32px;"></div>
+              <div class="relative z-10 text-center px-6">
+                <div class="w-16 h-16 mx-auto rounded-2xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center mb-4">
+                  <svg class="w-8 h-8 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <h3 class="text-white font-bold text-lg">Leather Electrical Rental Apartments</h3>
+                <p class="text-slate-300 text-sm mt-1">Lae, Morobe Province, Papua New Guinea</p>
+                <p class="text-xs text-amber-300 mt-4 bg-navy-900/80 inline-block px-3 py-1.5 rounded-lg border border-amber-400/20">
+                  Embed your exact Google Maps iframe here anytime
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 7. CONTACT & VIEWING FORM ======================== -->
+  <section id="contact" class="py-20 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-10 items-start">
+        <!-- Info Column -->
+        <div class="lg:col-span-2 reveal">
+          <span class="text-amber-600 font-semibold text-sm uppercase tracking-widest">Book a Viewing</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Inquire or Reserve Your Unit Today</h2>
+          <p class="text-slate-600 mt-4 leading-relaxed">
+            With only <strong>7 units available</strong> (1 × 4-Bedroom and 6 × 2-Bedroom) at <strong>K3,000 / month</strong>, submit the form to schedule an inspection in Lae or ask any questions.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500 font-medium">Location</p>
+                <p class="text-sm font-bold text-navy-900">Lae, Morobe Province, Papua New Guinea</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500 font-medium">Rental Rate</p>
+                <p class="text-sm font-bold text-navy-900">K3,000 / month</p>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+              <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500 font-medium">Managed By</p>
+                <p class="text-sm font-bold text-navy-900">Leather Electrical, Lae</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Column -->
+        <div class="lg:col-span-3 reveal">
+          <form id="inquiryForm" novalidate class="bg-slate-50 rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-lg space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="fullName" class="block text-sm font-semibold text-navy-900 mb-1.5">Full Name *</label>
+                <input id="fullName" type="text" required placeholder="e.g. John Kila" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none text-sm" />
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-semibold text-navy-900 mb-1.5">Phone / WhatsApp *</label>
+                <input id="phone" type="tel" required placeholder="e.g. +675 7XXX XXXX" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none text-sm" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="email" class="block text-sm font-semibold text-navy-900 mb-1.5">Email Address *</label>
+                <input id="email" type="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none text-sm" />
+              </div>
+              <div>
+                <label for="unitSelect" class="block text-sm font-semibold text-navy-900 mb-1.5">Preferred Unit *</label>
+                <select id="unitSelect" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none text-sm">
+                  <option value="2-Bedroom Unit">2-Bedroom Unit — K3,000/month (6 available)</option>
+                  <option value="4-Bedroom Unit">4-Bedroom Unit — K3,000/month (1 available)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="moveInDate" class="block text-sm font-semibold text-navy-900 mb-1.5">Preferred Move-in Date</label>
+              <input id="moveInDate" type="date" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none text-sm" />
+            </div>
+
+            <div>
+              <label for="message" class="block text-sm font-semibold text-navy-900 mb-1.5">Message / Viewing Request</label>
+              <textarea id="message" rows="4" placeholder="Let us know your preferred inspection day or any questions..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none text-sm resize-none"></textarea>
+            </div>
+
+            <div id="formError" class="hidden text-sm text-red-600 bg-red-50 border border-red-200 px-4 py-3 rounded-xl"></div>
+
+            <button type="submit" class="w-full py-4 rounded-xl bg-navy-900 hover:bg-amber-500 hover:text-navy-900 text-white font-bold text-base shadow-lg transition-all">
+              Submit Viewing Inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 8. FOOTER ======================== -->
+  <footer class="bg-navy-900 text-slate-300 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+        <div>
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-9 h-9 rounded-lg bg-amber-500 flex items-center justify-center">
+              <svg class="w-5 h-5 text-navy-900" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <span class="text-white font-bold text-base">Leather Electrical Rental Apartments</span>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Quality, secure residential living in Lae, Morobe Province, Papua New Guinea. 7 modern units available at K3,000/month.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-semibold mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#home" class="hover:text-amber-400 transition-colors">Home</a></li>
+            <li><a href="#units" class="hover:text-amber-400 transition-colors">Units & Pricing</a></li>
+            <li><a href="#gallery" class="hover:text-amber-400 transition-colors">10-Photo Gallery</a></li>
+            <li><a href="#amenities" class="hover:text-amber-400 transition-colors">Amenities</a></li>
+            <li><a href="#contact" class="hover:text-amber-400 transition-colors">Book a Viewing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-semibold mb-3">Property Info</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li>📍 Lae, Morobe Province, PNG</li>
+            <li>💰 K3,000 / month</li>
+            <li>🏠 1 × 4-Bedroom & 6 × 2-Bedroom Units</li>
+            <li>⚡ Maintained by Leather Electrical</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>&copy; 2026 Leather Electrical Rental Apartments. All rights reserved.</p>
+        <p>Lae, Morobe Province, Papua New Guinea</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== LIGHTBOX MODAL ======================== -->
+  <div id="lightbox" class="fixed inset-0 z-[100] hidden bg-navy-900/95 backdrop-blur-md flex items-center justify-center p-4">
+    <button id="lightboxClose" aria-label="Close Lightbox" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-slate-800 hover:bg-amber-500 text-white hover:text-navy-900 flex items-center justify-center transition-colors">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <button id="lightboxPrev" aria-label="Previous Photo" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-slate-800/90 hover:bg-amber-500 text-white hover:text-navy-900 flex items-center justify-center transition-colors">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+    </button>
+    <div class="max-w-5xl w-full text-center">
+      <img id="lightboxImg" src="" alt="Apartment Photo" class="max-h-[78vh] mx-auto rounded-2xl shadow-2xl object-contain" />
+      <p id="lightboxCaption" class="text-slate-200 text-sm font-medium mt-4"></p>
+    </div>
+    <button id="lightboxNext" aria-label="Next Photo" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-slate-800/90 hover:bg-amber-500 text-white hover:text-navy-900 flex items-center justify-center transition-colors">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <!-- ======================== CONFIRMATION TOAST / MODAL ======================== -->
+  <div id="confirmationModal" class="fixed inset-0 z-[110] hidden bg-navy-900/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-7 text-center shadow-2xl">
+      <div class="w-16 h-16 mx-auto rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mb-4">
+        <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+      </div>
+      <h3 class="text-2xl font-extrabold text-navy-900">Inquiry Received!</h3>
+      <p id="confirmationText" class="text-slate-600 text-sm mt-2 leading-relaxed"></p>
+      <button id="closeConfirmBtn" class="mt-6 w-full py-3.5 rounded-xl bg-navy-900 hover:bg-amber-500 hover:text-navy-900 text-white font-semibold transition-colors">
+        Done
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================== JAVASCRIPT ======================== -->
+  <script>
+    // ---------- Mobile Menu ----------
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // ---------- Scroll Reveal ----------
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // ---------- Unit Filter ----------
+    const filterBtns = document.querySelectorAll('.unit-filter-btn');
+    const unitCards = document.querySelectorAll('.unit-card');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-navy-900', 'text-white', 'shadow');
+          b.classList.add('text-slate-700');
+        });
+        btn.classList.add('bg-navy-900', 'text-white', 'shadow');
+        btn.classList.remove('text-slate-700');
+
+        unitCards.forEach(card => {
+          if (filter === 'all' || card.dataset.unitType === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // ---------- Pre-fill Contact Form from Unit Cards ----------
+    function reserveUnit(unitName) {
+      const select = document.getElementById('unitSelect');
+      select.value = unitName;
+      const msg = document.getElementById('message');
+      if (!msg.value.trim()) {
+        msg.value = `Hi, I am interested in renting a ${unitName} (K3,000/month) at Leather Electrical Rental Apartments in Lae. Please let me know when I can arrange a viewing.`;
+      }
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      select.focus({ preventScroll: true });
+    }
+
+    // ---------- 10-Photo Interactive Gallery with Live Upload ----------
+    const defaultPhotos = [
+      { title: 'Photo 1 — Apartment Exterior', src: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Photo 2 — Spacious Living Area', src: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Photo 3 — Modern Kitchen', src: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Photo 4 — Master Bedroom', src: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Photo 5 — Guest Bedroom', src: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Photo 6 — Tiled Bathroom', src: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Photo 7 — Dining Area', src: 'https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Photo 8 — 4-Bedroom Lounge', src: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Photo 9 — Balcony & View', src: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80' },
+      { title: 'Photo 10 — Secure Compound & Parking', src: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80' },
+    ];
+
+    let galleryPhotos = defaultPhotos.map(p => ({ ...p }));
+    let activeReplaceIndex = null;
+    let currentLightboxIndex = 0;
+
+    const galleryGrid = document.getElementById('galleryGrid');
+    const multiPhotoInput = document.getElementById('multiPhotoInput');
+    const singlePhotoInput = document.getElementById('singlePhotoInput');
+
+    function renderGallery() {
+      galleryGrid.innerHTML = '';
+      galleryPhotos.forEach((photo, index) => {
+        const card = document.createElement('div');
+        card.className = 'group relative aspect-[4/3] rounded-2xl overflow-hidden bg-slate-800 border border-slate-700 cursor-pointer';
+        card.innerHTML = `
+          <img src="${photo.src}" alt="${photo.title}"
+            onerror="this.src='https://placehold.co/600x450/1e293b/fbbf24?text=Photo+${index + 1}'"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+          <div class="absolute inset-0 bg-gradient-to-t from-navy-900/90 via-transparent to-transparent opacity-80 group-hover:opacity-100 transition-opacity"></div>
+          <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-navy-900/80 text-amber-400 text-[11px] font-bold">#${index + 1}</span>
+          <button type="button" data-replace="${index}" class="replace-btn absolute top-2 right-2 px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-900 text-[11px] font-bold opacity-95 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity shadow">
+            Replace
+          </button>
+          <p class="absolute bottom-2 left-2.5 right-2.5 text-[11px] sm:text-xs font-medium text-white truncate">${photo.title}</p>
+        `;
+
+        // Open lightbox on tile click
+        card.addEventListener('click', (e) => {
+          if (e.target.closest('.replace-btn')) return;
+          openLightbox(index);
+        });
+
+        // Replace single slot
+        card.querySelector('.replace-btn').addEventListener('click', (e) => {
+          e.stopPropagation();
+          activeReplaceIndex = index;
+          singlePhotoInput.value = '';
+          singlePhotoInput.click();
+        });
+
+        galleryGrid.appendChild(card);
+      });
+    }
+
+    document.getElementById('uploadMultiBtn').addEventListener('click', () => {
+      multiPhotoInput.value = '';
+      multiPhotoInput.click();
+    });
+
+    multiPhotoInput.addEventListener('change', (e) => {
+      const files = Array.from(e.target.files).slice(0, 10);
+      files.forEach((file, i) => {
+        const reader = new FileReader();
+        reader.onload = (evt) => {
+          galleryPhotos[i] = {
+            title: `Photo ${i + 1} — ${file.name.replace(/\.[^/.]+$/, '')}`,
+            src: evt.target.result
+          };
+          renderGallery();
+        };
+        reader.readAsDataURL(file);
+      });
+    });
+
+    singlePhotoInput.addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file || activeReplaceIndex === null) return;
+      const reader = new FileReader();
+      reader.onload = (evt) => {
+        galleryPhotos[activeReplaceIndex] = {
+          title: `Photo ${activeReplaceIndex + 1} — ${file.name.replace(/\.[^/.]+$/, '')}`,
+          src: evt.target.result
+        };
+        renderGallery();
+      };
+      reader.readAsDataURL(file);
+    });
+
+    document.getElementById('resetGalleryBtn').addEventListener('click', () => {
+      galleryPhotos = defaultPhotos.map(p => ({ ...p }));
+      renderGallery();
+    });
+
+    // ---------- Lightbox ----------
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+
+    function openLightbox(index) {
+      currentLightboxIndex = index;
+      updateLightbox();
+      lightbox.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function updateLightbox() {
+      const photo = galleryPhotos[currentLightboxIndex];
+      lightboxImg.src = photo.src;
+      lightboxCaption.textContent = `${currentLightboxIndex + 1} / ${galleryPhotos.length} — ${photo.title}`;
+    }
+
+    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+    document.getElementById('lightboxPrev').addEventListener('click', () => {
+      currentLightboxIndex = (currentLightboxIndex - 1 + galleryPhotos.length) % galleryPhotos.length;
+      updateLightbox();
+    });
+    document.getElementById('lightboxNext').addEventListener('click', () => {
+      currentLightboxIndex = (currentLightboxIndex + 1) % galleryPhotos.length;
+      updateLightbox();
+    });
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') {
+        currentLightboxIndex = (currentLightboxIndex - 1 + galleryPhotos.length) % galleryPhotos.length;
+        updateLightbox();
+      }
+      if (e.key === 'ArrowRight') {
+        currentLightboxIndex = (currentLightboxIndex + 1) % galleryPhotos.length;
+        updateLightbox();
+      }
+    });
+
+    // Initialize gallery
+    renderGallery();
+
+    // ---------- Contact Form Validation & Confirmation ----------
+    const inquiryForm = document.getElementById('inquiryForm');
+    const formError = document.getElementById('formError');
+    const confirmationModal = document.getElementById('confirmationModal');
+    const confirmationText = document.getElementById('confirmationText');
+
+    inquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formError.classList.add('hidden');
+
+      const name = document.getElementById('fullName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const unit = document.getElementById('unitSelect').value;
+
+      if (!name || !phone || !email) {
+        formError.textContent = 'Please fill in your Name, Phone/WhatsApp, and Email address.';
+        formError.classList.remove('hidden');
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        formError.textContent = 'Please enter a valid email address.';
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      confirmationText.textContent = `Thank you, ${name}! Your viewing inquiry for a ${unit} (K3,000/month) at Leather Electrical Rental Apartments in Lae has been recorded. Our team will contact you at ${phone} or ${email}.`;
+      confirmationModal.classList.remove('hidden');
+      inquiryForm.reset();
+    });
+
+    document.getElementById('closeConfirmBtn').addEventListener('click', () => {
+      confirmationModal.classList.add('hidden');
+    });
+  </script>
+</body>
+</html>
